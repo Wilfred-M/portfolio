@@ -31,3 +31,17 @@ article{
     padding: 16px;
     margin-bottom: 16px;
 }
+
+body.dark {
+    background: #111827;
+    color: #e5e7eb;
+}
+
+body.dark h2,
+body.dark h3 {
+    color: #93c5fd;
+}
+body.dark article {
+    background: #1f2937;
+    border-color: #374151;
+}
