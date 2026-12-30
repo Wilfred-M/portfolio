@@ -1,4 +1,4 @@
-// 1. TYPING WORDS
+
 const words = ["Data analytics", "Software development", "Machine learning", "Time series forecasting"];
 const typed = document.getElementById("typed");
 let wordNumber = 0;
@@ -11,10 +11,10 @@ function type() {
     typed.textContent = word.slice(0, letters);
     let wait = deleting ? 40 : 90;
 
-    if (letters === word.length) {          // word finished: pause, then delete
+    if (letters === word.length) {          
         deleting = true;
         wait = 1500;
-    } else if (letters === 0) {             // word gone: move to the next one
+    } else if (letters === 0) {            
         deleting = false;
         wordNumber = (wordNumber + 1) % words.length;
     }
@@ -22,7 +22,7 @@ function type() {
 }
 type();
 
-// 2. COUNT UP AND FILL A RING
+
 function fillRing(ring) {
     const circle = ring.querySelector("span");
     const target = Number(ring.dataset.level);
@@ -35,13 +35,13 @@ function fillRing(ring) {
     }, 20);
 }
 
-// 3. ANIMATE EACH SECTION WHEN IT COMES INTO VIEW
+
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         entry.target.classList.remove("waiting");
         entry.target.querySelectorAll(".ring").forEach(fillRing);
-        observer.unobserve(entry.target);   // only animate once
+        observer.unobserve(entry.target);   
     });
 }, { threshold: 0.15 });
 
@@ -50,7 +50,7 @@ document.querySelectorAll("section").forEach(function (section) {
     observer.observe(section);
 });
 
-// 4. READ MORE BUTTONS
+
 document.querySelectorAll(".more-button").forEach(function (button) {
     button.addEventListener("click", function () {
         const more = button.parentElement.querySelector(".more");
@@ -59,7 +59,7 @@ document.querySelectorAll(".more-button").forEach(function (button) {
     });
 });
 
-// 5. LIGHT AND DARK MODE
+
 const themeButton = document.getElementById("theme-button");
 themeButton.addEventListener("click", function () {
     document.body.classList.toggle("light");
