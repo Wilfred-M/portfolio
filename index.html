@@ -7,57 +7,115 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <button id="theme-button">Light mode</button>
+  </nav>
+
+  <!-- PHOTO AND NAME -->
   <header>
+    <div class="photo">
+      <span>WM</span>
+      <!-- Put a picture called photo.jpg in this folder -->
+      <img src="photo.jpg.jpeg" alt="Wilfred Munashe Muberekwa" onerror="this.remove()">
+    </div>
     <h1>Wilfred Munashe Muberekwa</h1>
-    <p>Data analytics and software development</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contacts">Contacts</a>
-    </nav>
-    <button id="theme-button">Dark mode</button>
+    <p class="typing"><span id="typed">Data analytics and software development</span></p>
   </header>
 
   <main>
     <section id="about">
-    <h2>About me</h2>
-    <p>
-      BSc Computer Science and Statistics graduate with an Honours in
-      Mathematical Statistics (Cum Laude) from Nelson Mandela University. My
-      interests include programming, machine learning, neural networks and time
-      series analysis. I enjoy using critical thinking to solve real problems with
-      data.
-    </p>
+      <h2>About me</h2>
+      <p>BSc Computer Science and Statistics graduate with an Honours in Mathematical
+      Statistics (cum laude) from Nelson Mandela University. My interests include
+      programming, machine learning, neural networks and time series analysis. I enjoy
+      using critical thinking to solve real problems with data.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Honours in Mathematical Statistics (cum laude)</h3>
+        <p>Nelson Mandela University. Average: <b>76%</b></p>
+        <div class="bar"><div style="--level: 76%"></div></div>
+      </div>
+      <div class="card">
+        <h3>BSc Computer Science and Statistics</h3>
+        <p>Nelson Mandela University. Average: <b>65%</b></p>
+        <div class="bar"><div style="--level: 65%"></div></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Programming languages</h2>
+      <p class="note">Self assessed levels</p>
+      <!-- To change a ring, change only data-level -->
+      <div class="rings">
+        <div class="ring" data-level="70"><span>0%</span><p>Java</p></div>
+        <div class="ring" data-level="65"><span>0%</span><p>Python</p></div>
+        <div class="ring" data-level="60"><span>0%</span><p>C#</p></div>
+        <div class="ring" data-level="70"><span>0%</span><p>SQL</p></div>
+        <div class="ring" data-level="70"><span>0%</span><p>R</p></div>
+        <div class="ring" data-level="68"><span>0%</span><p>HTML</p></div>
+        <div class="ring" data-level="68"><span>0%</span><p>CSS</p></div>
+        <div class="ring" data-level="62"><span>0%</span><p>JavaScript</p></div>
+      </div>
+
+      <h2>Other skills</h2>
+      <ul class="tags">
+        <li>Machine learning</li>
+        <li>Time series analysis</li>
+        <li>Neural networks</li>
+        <li>Data wrangling</li>
+        <li>Data visualisation</li>
+        <li>Statistical modelling</li>
+        <li>Power BI</li>
+        <li>Excel</li>
+        <li>Git and GitHub</li>
+      </ul>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
-      <article>
-        <h3>
-          A Comperative Analysis of Time Series and Machine Learning Approaches for Electricity Consumption Forecasting in South Africa  
-        </h3>
-        <p>
-          Forecasting Electricity consumption in South Africa using Machine learning methods and Time Series
-        </p>
+      <article class="card">
+        <h3>Electricity consumption forecasting</h3>
+        <p>A comparative analysis of time series and machine learning approaches
+        in South Africa.</p>
+        <div class="more" hidden>
+          <p>Used monthly data from 1985 to 2025 to compare exponential smoothing
+          models with Random Forest in R. Random Forest produced the most accurate
+          forecasts.</p>
+        </div>
+        <button class="more-button">Read more</button>
       </article>
-
-      <article>
-        <h3>
-          NEXTSTEPUNI
-        </h3>
-        <p>
-          A decision support application built with Java and SQL.
-        </p>
+      <article class="card">
+        <h3>NEXTSTEPUNI</h3>
+        <p>A decision support desktop application.</p>
+        <div class="more" hidden>
+          <p>My final year project, built with Java and SQL.</p>
+        </div>
+        <button class="more-button">Read more</button>
       </article>
-    </section>
-
-    <section id="contacts">
-      <h2>Contacts</h2>
-      <p>Email: <a href="mailto:muberekwawilfred@gmail.com">muberekwawilfred@gmail.com</a></p>
-      <p><a href="https://github.com/Wilfred-M/portfolio">GitHub</a></p>
-      <p><a href="www.linkedin.com/in/wilfred-munashe-muberekwa-64482b26b">LinkedIn</a></p>
+      <article class="card">
+        <h3>This portfolio</h3>
+        <p>An interactive website.</p>
+        <div class="more" hidden>
+          <p>Built with HTML, CSS and JavaScript, and tracked with Git.</p>
+        </div>
+        <button class="more-button">Read more</button>
+      </article>
     </section>
   </main>
+
+  <footer>
+    <a href="mailto:muberekwawilfred@gmail.com">Email</a>
+    <a href="https://github.com/Wilfred-M">GitHub</a>
+    <a href="https://www.linkedin.com/in/wilfred-munashe-muberekwa-64482b26b">LinkedIn</a>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
